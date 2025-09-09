@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InteractiveAutoBug", "InteractiveAutoBug\InteractiveAutoBug\InteractiveAutoBug.csproj", "{B6E6648F-AADE-48C1-9F02-4B511C726577}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InteractiveAutoBug.Client", "InteractiveAutoBug\InteractiveAutoBug.Client\InteractiveAutoBug.Client.csproj", "{8F7556FC-2220-42A5-A30A-0C6E76B40F0E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B6E6648F-AADE-48C1-9F02-4B511C726577}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B6E6648F-AADE-48C1-9F02-4B511C726577}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B6E6648F-AADE-48C1-9F02-4B511C726577}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B6E6648F-AADE-48C1-9F02-4B511C726577}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8F7556FC-2220-42A5-A30A-0C6E76B40F0E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8F7556FC-2220-42A5-A30A-0C6E76B40F0E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8F7556FC-2220-42A5-A30A-0C6E76B40F0E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8F7556FC-2220-42A5-A30A-0C6E76B40F0E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CB52B3AA-B8D3-4818-957D-603935CBE6D3}
+	EndGlobalSection
+EndGlobal
